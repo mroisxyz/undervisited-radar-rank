@@ -264,3 +264,4 @@ function main(): void {
 }
 
 main();
+// ET80+GB150 kind-gated breakout ranker; deterministic, no randomness.
